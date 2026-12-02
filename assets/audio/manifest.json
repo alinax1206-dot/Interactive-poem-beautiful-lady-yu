@@ -1,0 +1,92 @@
+{
+  "guqin": {
+    "source": "Guqin- Background Music.mp3",
+    "duration": 175.36,
+    "input_lufs": "-14.31",
+    "input_peak_db": "-6.79",
+    "target_lufs": -23,
+    "bytes": 2806302
+  },
+  "leaves": {
+    "source": "leaves rustling.wav",
+    "duration": 25.99,
+    "input_lufs": "-21.35",
+    "input_peak_db": "-2.88",
+    "target_lufs": -23,
+    "bytes": 312886
+  },
+  "voices": {
+    "source": "distant conversation.wav",
+    "duration": 20.48,
+    "input_lufs": "-20.58",
+    "input_peak_db": "-5.96",
+    "target_lufs": -23,
+    "bytes": 246604
+  },
+  "bell": {
+    "source": "bell harmonic.wav",
+    "duration": 15.0,
+    "input_lufs": "-31.52",
+    "input_peak_db": "-9.18",
+    "target_lufs": -23,
+    "bytes": 180952
+  },
+  "clink": {
+    "source": "ceramic cup clink single.wav",
+    "duration": 0.7,
+    "input_lufs": "-21.76",
+    "input_peak_db": "-3.30",
+    "target_lufs": -23,
+    "bytes": 9331
+  },
+  "pluck": {
+    "source": "soft pluck.mp3",
+    "duration": 1.44,
+    "input_lufs": "-39.76",
+    "input_peak_db": "-19.04",
+    "target_lufs": -23,
+    "bytes": 18193
+  },
+  "teacups": {
+    "source": "tea cups touching.wav",
+    "duration": 20.87,
+    "input_lufs": "-21.59",
+    "input_peak_db": "-2.21",
+    "target_lufs": -23,
+    "bytes": 251446
+  },
+  "wind": {
+    "source": "strong wind.wav",
+    "duration": 260.98,
+    "input_lufs": "-23.54",
+    "input_peak_db": "-9.30",
+    "target_lufs": -23,
+    "bytes": 901091,
+    "playback_duration": 75
+  },
+  "river": {
+    "source": "gentle river.wav",
+    "duration": 46.2,
+    "input_lufs": "-20.65",
+    "input_peak_db": "-5.98",
+    "target_lufs": -23,
+    "bytes": 555198
+  },
+  "fabric": {
+    "source": "fabric.wav",
+    "duration": 40.72,
+    "input_lufs": "-31.26",
+    "input_peak_db": "-2.03",
+    "target_lufs": -23,
+    "bytes": 489437
+  },
+  "breeze": {
+    "source": "Wind Leaves.wav",
+    "duration": 78.56,
+    "input_lufs": "-29.46",
+    "input_peak_db": "-1.86",
+    "target_lufs": -23,
+    "bytes": 540778,
+    "playback_duration": 45
+  }
+}
