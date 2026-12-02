@@ -1,0 +1,26 @@
+/* Final typographic refinement. Keep Georgia / Songti; reduce tracking and italics. */
+:root{--ui-tracking:.025em;--poem-tracking:.065em}
+body{font-family:Georgia,'Songti SC','Noto Serif CJK SC',serif}
+button,header,footer,small,.identity,.enter-whisper,.intro-eyebrow,.intro-sheet h2,.intro-note,.instruction-card strong,.instruction-card span,#gesture-panel,#gesture-status,#gesture-hint-label,.gesture-key,#encounter-title,#encounter-instruction,#encounter-action,#interact-feedback,#progress-verse-label,.quiet-bottom button{font-style:normal!important;font-weight:400;letter-spacing:var(--ui-tracking)!important}
+.identity{letter-spacing:.13em!important;font-size:10px}
+.cover-content h1{letter-spacing:.16em;padding-left:.16em;font-weight:400}
+.cover-english{font-style:normal;font-weight:400;letter-spacing:.015em}
+.cover-author,.cover-author span{font-style:normal;letter-spacing:.025em}
+.cover-author span:first-child{letter-spacing:.09em}
+.cover-subtitle{font-style:italic;letter-spacing:0;line-height:1.8}
+.enter-whisper{letter-spacing:.035em!important}
+#verse #english{font-style:normal;font-weight:400;letter-spacing:0;line-height:1.5}
+#verse #chinese{font-style:normal;font-weight:400;letter-spacing:var(--poem-tracking);line-height:1.65}
+.intro-eyebrow{letter-spacing:.14em!important;font-size:9px}
+.intro-sheet h2{font-size:25px;font-weight:400;line-height:1.5}
+.intro-note{font-size:12px;line-height:1.65;opacity:.65}
+#encounter-title{letter-spacing:.06em!important;font-size:18px}
+#encounter-instruction{letter-spacing:.015em!important;line-height:1.6}
+#interact-feedback{letter-spacing:.025em!important}
+#progress-verse-label{letter-spacing:.05em!important}
+.poem-row span{font-style:normal;font-weight:400;letter-spacing:0}
+.poem-row p{font-style:normal;font-weight:400;letter-spacing:.065em}
+.ending-heading h2{font-weight:400;letter-spacing:.11em}
+.ending-heading h2 em{font-style:normal;font-weight:400;letter-spacing:.015em}
+.ending-heading p,.ending-heading p span{font-style:normal;letter-spacing:.025em}
+@media(max-width:750px){.intro-sheet h2{font-size:22px}.cover-content h1{letter-spacing:.14em;padding-left:.14em}}
